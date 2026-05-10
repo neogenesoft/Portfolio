@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Senthilkumar Rengaraj - Solution Architect with 15+ years of experience in enterprise application design, Azure cloud solutions, and .NET development. Expert in microservices, distributed systems, and AI-powered applications.">
+  <meta name="keywords" content=".NET Core, C#, ASP.NET Web API, Angular, TypeScript, Solution Architecture, Microservices, Azure, Azure DevOps, REST APIs, Cosmos DB, SQL Server, Entity Framework, Cloud Solutions, Enterprise Architecture">
+  <meta name="author" content="Senthilkumar Rengaraj">
+  <meta name="robots" content="index, follow">
+  <title>Senthilkumar Rengaraj | Solution Architect | .NET & Azure Expert</title>
+
+  <!-- JSON-LD Schema Markup for Person Profile -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "Person",
+    "name": "Senthilkumar Rengaraj",
+    "jobTitle": "Senior Software Developer | Solution Architect",
+    "email": "mailto:rsenthil.rengaraj@gmail.com",
+    "telephone": "+971-50-690-5428",
+    "url": "https://portfolio-murex-sigma-cfux7mzgda.vercel.app",
+    "sameAs": [
+      "https://linkedin.com/in/senthilkumar-rengaraj"
+    ],
+    "description": "Technology leader with 15+ years of experience in enterprise application design and delivery using .NET, Azure, and Angular.",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "B&S"
+    }
+  }
+  </script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #f4f7fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      color: white;
+      padding: 60px 40px;
+      border-radius: 20px;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .hero h2 {
+      font-size: 22px;
+      font-weight: 400;
+      margin-bottom: 20px;
+      color: #cbd5e1;
+    }
+
+    .hero p {
+      max-width: 850px;
+      margin: auto;
+      font-size: 16px;
+    }
+
+    .contact {
+      margin-top: 25px;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .contact a {
+      color: #cbd5e1;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .section {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    }
+
+    .section h3 {
+      color: #1e3a8a;
+      margin-bottom: 20px;
+      font-size: 26px;
+      border-left: 5px solid #2563eb;
+      padding-left: 12px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: #f8fafc;
+      padding: 20px;
+      border-radius: 14px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .skill-card h4 {
+      color: #0f172a;
+      margin-bottom: 10px;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .skill-card p {
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .skills-text {
+      font-size: 0.85em;
+      color: #666;
+      background: #f8fafc;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .experience {
+      margin-bottom: 35px;
+      padding-bottom: 25px;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .experience:last-child {
+      border-bottom: none;
+    }
+
+    .experience h4 {
+      font-size: 18px;
+      color: #111827;
+      margin-bottom: 5px;
+    }
+
+    .job-title {
+      color: #2563eb;
+      font-weight: 600;
+      font-size: 15px;
+      margin-bottom: 3px;
+    }
+
+    .job-dates {
+      color: #64748b;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+
+    .experience ul {
+      margin-top: 12px;
+      padding-left: 20px;
+    }
+
+    .experience li {
+      margin-bottom: 10px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .projects-list li,
+    .achievements-list li {
+      margin-bottom: 12px;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .education-block {
+      margin-bottom: 15px;
+    }
+
+    .education-block strong {
+      color: #111827;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .education-block em {
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    .footer {
+      text-align: center;
+      color: #64748b;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    /* ATS-friendly hidden content for parsing */
+    .ats-content {
+      font-size: 0;
+      height: 0;
+      overflow: hidden;
+      visibility: hidden;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .hero h2 {
+        font-size: 18px;
+      }
+
+      .section {
+        padding: 20px;
+      }
+
+      .section h3 {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- HERO SECTION -->
+    <section class="hero" itemscope itemtype="https://schema.org/Person">
+      <h1 itemprop="name">Senthilkumar Rengaraj</h1>
+      <h2 itemprop="jobTitle">Senior Software Developer | Solution Architect | Azure & .NET Technology Leader</h2>
+
+      <p itemprop="description">
+        Technology leader with 15+ years of experience in enterprise application
+        design and delivery using .NET, Azure, and Angular. Experienced in leading
+        cross-functional teams at global organizations including B&S, Brillio,
+        Infosys, and Aspire Systems. Passionate about building scalable enterprise
+        platforms, cloud-native solutions, and AI-powered applications that improve
+        operational efficiency and business growth.
+      </p>
+
+      <address class="contact">
+        <p>📍 Dubai, United Arab Emirates</p>
+        <p>📧 <a href="mailto:rsenthil.rengaraj@gmail.com" itemprop="email">rsenthil.rengaraj@gmail.com</a></p>
+        <p>📱 <a href="tel:+971506905428" itemprop="telephone">+971 50 690 5428</a></p>
+        <p>🔗 <a href="https://linkedin.com/in/senthilkumar-rengaraj" itemprop="sameAs">linkedin.com/in/senthilkumar-rengaraj</a></p>
+      </address>
+    </section>
+
+    <!-- TECHNICAL EXPERTISE SECTION -->
+    <section class="section" itemscope itemtype="https://schema.org/SkillsSpecialty">
+      <h3>Technical Expertise</h3>
+
+      <!-- ATS-friendly text content -->
+      <div class="skills-text">
+        <strong>Core Technologies:</strong> .NET Core, C#, ASP.NET Web API, Angular, TypeScript, Entity Framework, LINQ, WCF, WPF<br/>
+        <strong>Architecture & Design:</strong> Solution Architecture, Microservices, Distributed Systems, Event-Driven Architecture, API Design, Design Patterns<br/>
+        <strong>Cloud & DevOps:</strong> Microsoft Azure, Azure Functions, Azure OpenAI, Azure DevOps, Azure Cognitive Services, CI/CD Pipelines, AWS Lambda, S3<br/>
+        <strong>Database & Integration:</strong> REST APIs, Cosmos DB, SQL Server, XML Processing, API Integrations, GraphQL<br/>
+        <strong>Other Skills:</strong> Progressive Web Applications, Mobile Applications, HTML5, Agile Methodologies, Team Leadership, Technical Documentation
+      </div>
+
+      <!-- Visual skill cards -->
+      <div class="skills-grid">
+
+        <div class="skill-card" itemscope itemtype="https://schema.org/Thing">
+          <h4 itemprop="name">Microsoft Stack</h4>
+          <p itemprop="description">
+            .NET Core, C#, ASP.NET Web API, Angular, TypeScript,
+            Entity Framework, LINQ, WCF, WPF
+          </p>
+        </div>
+
+        <div class="skill-card" itemscope itemtype="https://schema.org/Thing">
+          <h4 itemprop="name">Architecture & Design</h4>
+          <p itemprop="description">
+            Solution Architecture, Microservices, Distributed Systems,
+            Event-Driven Architecture, API Design, Design Patterns
+          </p>
+        </div>
+
+        <div class="skill-card" itemscope itemtype="https://schema.org/Thing">
+          <h4 itemprop="name">Cloud & DevOps</h4>
+          <p itemprop="description">
+            Azure Functions, Azure OpenAI, Azure DevOps,
+            Azure Cognitive Services, CI/CD Pipelines, AWS Services
+          </p>
+        </div>
+
+        <div class="skill-card" itemscope itemtype="https://schema.org/Thing">
+          <h4 itemprop="name">Database & Integration</h4>
+          <p itemprop="description">
+            REST APIs, Cosmos DB, SQL Server,
+            XML Processing, API Integrations, GraphQL
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE SECTION -->
+    <section class="section">
+      <h3>Professional Experience</h3>
+
+      <article class="experience" itemscope itemtype="https://schema.org/EmployeeRole">
+        <h4 itemprop="hiringOrganization" itemscope itemtype="https://schema.org/Organization">
+          <span itemprop="name">B&S</span>, Dubai, United Arab Emirates
+        </h4>
+        <div class="job-title" itemprop="jobTitle">Senior Software Developer / Solution Architect</div>
+        <div class="job-dates">
+          <time datetime="2022-02-01" itemprop="startDate">Feb 2022</time> – 
+          <time itemprop="endDate">Present</time>
+        </div>
+
+        <ul>
+          <li>Architected enterprise applications using Angular and .NET Core APIs improving operational efficiency by 40%.</li>
+          <li>Engineered microservices-based workflows for order and invoice processing with scalable design patterns.</li>
+          <li>Implemented Azure Functions, Blob Storage, and Cognitive Services for automated document processing.</li>
+          <li>Integrated logistics carrier systems including Maersk, CMA CGM, and Hapag-Lloyd with reliable API integrations.</li>
+          <li>Led Azure OpenAI initiatives for intelligent enterprise data retrieval and advanced search capabilities.</li>
+        </ul>
+      </article>
+
+      <article class="experience" itemscope itemtype="https://schema.org/EmployeeRole">
+        <h4 itemprop="hiringOrganization" itemscope itemtype="https://schema.org/Organization">
+          <span itemprop="name">Brillio</span>, Chennai, India
+        </h4>
+        <div class="job-title" itemprop="jobTitle">Senior Technical Specialist / Tech Lead</div>
+        <div class="job-dates">
+          <time datetime="2015-11-01" itemprop="startDate">Nov 2015</time> – 
+          <time datetime="2022-01-31" itemprop="endDate">Jan 2022</time>
+        </div>
+
+        <ul>
+          <li>Delivered enterprise-grade applications using Angular, .NET, and cloud platforms for Fortune 500 clients.</li>
+          <li>Built Progressive Web Applications improving accessibility, performance, and user engagement.</li>
+          <li>Developed cloud-native solutions using AWS services including Lambda, S3, and EC2.</li>
+          <li>Implemented CI/CD pipelines using Azure DevOps to improve deployment efficiency and reduce time-to-market by 30%.</li>
+          <li>Mentored cross-functional teams and established best practices for code quality and architecture.</li>
+        </ul>
+      </article>
+
+      <article class="experience" itemscope itemtype="https://schema.org/EmployeeRole">
+        <h4 itemprop="hiringOrganization" itemscope itemtype="https://schema.org/Organization">
+          <span itemprop="name">Infosys</span>, Chennai, India
+        </h4>
+        <div class="job-title" itemprop="jobTitle">Technology Lead</div>
+        <div class="job-dates">
+          <time datetime="2010-11-01" itemprop="startDate">Nov 2010</time> – 
+          <time datetime="2015-11-30" itemprop="endDate">Nov 2015</time>
+        </div>
+
+        <ul>
+          <li>Developed enterprise-scale mobile banking applications serving millions of users with high availability requirements.</li>
+          <li>Built reusable frameworks and components reducing development time by 35% across multiple projects.</li>
+          <li>Defined enterprise technology roadmaps and scalable architectures for digital transformation initiatives.</li>
+          <li>Created HTML5-based front-end applications and mobile solutions for iOS and Android platforms.</li>
+          <li>Led technical teams in agile environments delivering projects on time and within budget.</li>
+        </ul>
+      </article>
+
+      <article class="experience" itemscope itemtype="https://schema.org/EmployeeRole">
+        <h4 itemprop="hiringOrganization" itemscope itemtype="https://schema.org/Organization">
+          <span itemprop="name">Aspire Systems</span>, Chennai, India
+        </h4>
+        <div class="job-title" itemprop="jobTitle">Software Engineer</div>
+        <div class="job-dates">
+          <time datetime="2008-07-01" itemprop="startDate">Jul 2008</time> – 
+          <time datetime="2009-04-30" itemprop="endDate">Apr 2009</time>
+        </div>
+
+        <ul>
+          <li>Developed enterprise applications using ASP.NET and WCF services for healthcare and financial sectors.</li>
+          <li>Designed optimized SQL database schemas and reusable UI components following best practices.</li>
+          <li>Implemented WPF desktop applications and proof-of-concept solutions for new technologies.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- KEY PROJECTS SECTION -->
+    <section class="section">
+      <h3>Key Projects</h3>
+
+      <ul class="projects-list">
+        <li><strong>Enterprise Digitalization Platform</strong> - Designed and delivered end-to-end enterprise platform using .NET Core and Angular microservices architecture</li>
+        <li><strong>Document Intelligence Solution</strong> - Implemented AI-powered document processing using Azure Cognitive Services and OpenAI APIs</li>
+        <li><strong>Logistics Integration Platform</strong> - Built scalable API-first platform integrating multiple carrier systems with event-driven architecture</li>
+        <li><strong>Product Registration Automation</strong> - Engineered automated workflow solution reducing manual processing by 40%</li>
+        <li><strong>Vessel Tracking Solution</strong> - Developed real-time tracking system using SignalR and Azure Services</li>
+        <li><strong>AI-Based Price Scraper</strong> - Created intelligent web scraping solution with machine learning capabilities</li>
+        <li><strong>Supplier Portal & Progressive Web Applications</strong> - Built responsive PWAs with offline capabilities and cross-platform support</li>
+        <li><strong>Hybrid Mobile Applications</strong> - Developed native mobile apps for iOS and Android using modern frameworks</li>
+        <li><strong>Banking Application Framework</strong> - Created reusable framework for building secure, scalable banking applications</li>
+      </ul>
+    </section>
+
+    <!-- KEY ACHIEVEMENTS SECTION -->
+    <section class="section">
+      <h3>Key Achievements</h3>
+
+      <ul class="achievements-list">
+        <li>Reduced manual processing by 40% through automation and microservices architecture implementation</li>
+        <li>Improved application performance by 30% using scalable design optimization and caching strategies</li>
+        <li>Delivered Azure-based enterprise cloud solutions improving operational efficiency and reducing infrastructure costs</li>
+        <li>Enabled enterprise-wide workflow automation through API-driven integrations with 99.9% uptime SLA</li>
+        <li>Successfully led cross-functional teams of 10+ members delivering projects on schedule and within budget</li>
+        <li>Mentored 15+ junior developers resulting in 5 promotions to senior technical roles</li>
+        <li>Architected microservices platform handling 1M+ transactions daily with horizontal scalability</li>
+      </ul>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="section" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+      <h3>Education</h3>
+
+      <div class="education-block">
+        <strong itemprop="name">Bachelor of Engineering (Electronics & Communication)</strong>
+        <em itemprop="educationalCredentialAwarded">
+          <span itemprop="credentialCategory">B.E. (ECE)</span>, 
+          <span itemprop="issuingOrganization">Anna University</span>, Chennai, India
+        </em>
+      </div>
+    </section>
+
+    <!-- HIDDEN ATS CONTENT FOR PARSING -->
+    <div class="ats-content">
+      <p>
+        Resume: Senthilkumar Rengaraj, Senior Software Developer, Solution Architect, .NET, Azure, C#, Angular, TypeScript, Microservices, Enterprise Architecture, Cloud Computing, Azure DevOps, REST APIs, SQL Server, Cosmos DB, Entity Framework, ASP.NET Web API, Progressive Web Applications, AWS, CI/CD, Team Leadership
+      </p>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      © 2026 Senthilkumar Rengaraj | Solution Architect Portfolio | Last Updated: May 2026
+    </div>
+
+  </div>
+
+</body>
+</html>
